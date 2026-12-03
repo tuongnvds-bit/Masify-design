@@ -1,8 +1,9 @@
 # Masify Design
 
-Bộ quy tắc thiết kế visual cho website Masify, đối chiếu từ trang [Banda Rotuliana Ajustable](https://masify.eu/products/banda-rotuliana-masify?variant=67886607106281) và mô hình trình bày của [Activeflow Flow Starter Kit](https://myactiveflow.com/products/flow-starter-kit).
+Quy chuẩn visual thương hiệu và khung nội dung sale page cho **toàn bộ danh mục Masify**, không gắn với một SKU.
 
-- [Masify visual system](docs/masify-visual-system.md): quy tắc màu, background, typography, bố cục, ảnh, element, nội dung và checklist bàn giao.
-- [Activeflow reference](docs/activeflow-reference.md): các pattern được tham chiếu và giới hạn áp dụng.
+- [Masify brand visual system](docs/masify-visual-system.md): màu, background, typography, component, hệ ảnh và quy tắc áp dụng cho nhiều nhóm sản phẩm.
+- [Sale page content framework](docs/sale-page-content-framework.md): phiếu đầu vào SKU, chuỗi nội dung, cách viết visual, ma trận claim và checklist.
+- [Activeflow reference](docs/activeflow-reference.md): pattern visual tham khảo; không dùng màu, logo hay claim của Activeflow cho Masify.
 
-Khảo sát ngày 03/12/2026. Đây là tài liệu thiết kế, không phải mã giao diện triển khai.
+Nguồn khảo sát: [Masify EU](https://masify.eu/collections/all), [Activeflow](https://myactiveflow.com/products/flow-starter-kit), [American BioLabs](https://american-biolabs.com/products/hair-regrowth-system), ngày 03/12/2026. American BioLabs là tham chiếu về **cách triển khai nội dung**, không phải nguồn chứng cứ cho sản phẩm Masify.
